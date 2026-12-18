@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="40%" r="72%">
+      <stop offset="0" stop-color="#2a3278"/>
+      <stop offset="1" stop-color="#0d1026"/>
+    </radialGradient>
+    <radialGradient id="hub" cx="38%" cy="36%" r="70%">
+      <stop offset="0" stop-color="#2a3270"/>
+      <stop offset="1" stop-color="#0e1230"/>
+    </radialGradient>
+    <linearGradient id="ptr" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffeaa9"/>
+      <stop offset=".5" stop-color="#ffd166"/>
+      <stop offset="1" stop-color="#f5a524"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" fill="url(#bg)"/>
+  <path d="M256.0 256.0 L184.9 108.4 A163.8 163.8 0 0 1 327.1 108.4 Z" fill="rgb(225,91,71)" stroke="#0c0e22" stroke-opacity=".3" stroke-width="1.5"/>
+  <path d="M256.0 256.0 L327.1 108.4 A163.8 163.8 0 0 1 415.7 219.5 Z" fill="rgb(211,208,34)" stroke="#0c0e22" stroke-opacity=".3" stroke-width="1.5"/>
+  <path d="M256.0 256.0 L415.7 219.5 A163.8 163.8 0 0 1 384.1 358.2 Z" fill="rgb(94,225,71)" stroke="#0c0e22" stroke-opacity=".3" stroke-width="1.5"/>
+  <path d="M256.0 256.0 L384.1 358.2 A163.8 163.8 0 0 1 256.0 419.8 Z" fill="rgb(34,211,158)" stroke="#0c0e22" stroke-opacity=".3" stroke-width="1.5"/>
+  <path d="M256.0 256.0 L256.0 419.8 A163.8 163.8 0 0 1 127.9 358.2 Z" fill="rgb(71,138,225)" stroke="#0c0e22" stroke-opacity=".3" stroke-width="1.5"/>
+  <path d="M256.0 256.0 L127.9 358.2 A163.8 163.8 0 0 1 96.3 219.5 Z" fill="rgb(108,34,211)" stroke="#0c0e22" stroke-opacity=".3" stroke-width="1.5"/>
+  <path d="M256.0 256.0 L96.3 219.5 A163.8 163.8 0 0 1 184.9 108.4 Z" fill="rgb(225,71,181)" stroke="#0c0e22" stroke-opacity=".3" stroke-width="1.5"/>
+  <circle cx="256" cy="256" r="176.6" fill="none" stroke="#161b3f" stroke-width="25.6"/>
+  <circle cx="256" cy="256" r="187.4" fill="none" stroke="#fff" stroke-opacity=".16" stroke-width="3"/>
+  <circle cx="179.4" cy="96.9" r="5.4" fill="rgb(255,209,102)"/><circle cx="238.4" cy="80.2" r="5.4" fill="rgb(154,168,255)"/><circle cx="299.6" cy="84.8" r="5.4" fill="rgb(255,209,102)"/><circle cx="355.5" cy="110.1" r="5.4" fill="rgb(154,168,255)"/><circle cx="399.4" cy="152.9" r="5.4" fill="rgb(255,209,102)"/><circle cx="426.0" cy="208.2" r="5.4" fill="rgb(154,168,255)"/><circle cx="432.1" cy="269.2" r="5.4" fill="rgb(255,209,102)"/><circle cx="417.0" cy="328.6" r="5.4" fill="rgb(154,168,255)"/><circle cx="382.5" cy="379.3" r="5.4" fill="rgb(255,209,102)"/><circle cx="332.6" cy="415.1" r="5.4" fill="rgb(154,168,255)"/><circle cx="273.6" cy="431.8" r="5.4" fill="rgb(255,209,102)"/><circle cx="212.4" cy="427.2" r="5.4" fill="rgb(154,168,255)"/><circle cx="156.5" cy="401.9" r="5.4" fill="rgb(255,209,102)"/><circle cx="112.6" cy="359.1" r="5.4" fill="rgb(154,168,255)"/><circle cx="86.0" cy="303.8" r="5.4" fill="rgb(255,209,102)"/><circle cx="79.9" cy="242.8" r="5.4" fill="rgb(154,168,255)"/><circle cx="95.0" cy="183.4" r="5.4" fill="rgb(255,209,102)"/><circle cx="129.5" cy="132.7" r="5.4" fill="rgb(154,168,255)"/>
+  <circle cx="256" cy="256" r="31.7" fill="url(#hub)" stroke="#fff" stroke-opacity=".25" stroke-width="3"/>
+  <path d="M256.0 234.5 L261.5 250.5 L277.5 256.0 L261.5 261.5 L256.0 277.5 L250.5 261.5 L234.5 256.0 L250.5 250.5 Z" fill="#ffd166"/>
+  <polygon points="224.3 204.8 287.7 204.8 256.0 135.7" fill="url(#ptr)" stroke="#0d1026" stroke-width="7" stroke-linejoin="round"/>
+</svg>
